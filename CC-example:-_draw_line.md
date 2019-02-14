@@ -127,7 +127,7 @@ def _draw_line(surf, color, x1, y1, x2, y2):
 
 - Edges = 34
 - Nodes = 24
-- Connected components = 1
+- Connected components = 1  
 34 - 24 + 2*1 = 12
 
 #### CC from hand calculation = 12
