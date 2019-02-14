@@ -121,7 +121,7 @@ def _draw_line(surf, color, x1, y1, x2, y2):
         #21
     #4
 ```
-[[https://imgur.com/fBuIwBF]]
+[[https://i.imgur.com/fBuIwBF.png]]
 
 ## Calculation
 
