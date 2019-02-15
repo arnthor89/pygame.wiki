@@ -21,7 +21,7 @@ else
    f4();
 ```
 
-Control flow representation (ignore the edge connecting the blue and red nodes):[https://en.wikipedia.org/wiki/Cyclomatic_complexity#/media/File:Control_flow_graph_of_function_with_two_if_else_statements.svg]  
+Control flow representation (ignore the edge connecting the blue and red nodes):[ https://en.wikipedia.org/wiki/Cyclomatic_complexity#/media/File:Control_flow_graph_of_function_with_two_if_else_statements.svg ]  
 The resulting CC is: 8 - 7 + 2*1 = 3 (8 edges, 7 nodes, 1 connected components).
 
 ## Implication for software testing
