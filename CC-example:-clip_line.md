@@ -118,10 +118,10 @@ def clip_line(line, left, top, right, bottom, use_float=False):
 
 ## Calculation
 
-- Edges = -
-- Nodes = -
+- Edges = 26
+- Nodes = 19
 - Connected components = 1  
-- - - + 2*1 = 12
+26 - 19 + 2*1 = 9
 
 #### CC from hand calculation = -
 
