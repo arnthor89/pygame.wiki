@@ -144,10 +144,10 @@ def SysFont(name, size, bold=False, italic=False, constructor=None):
 ## Calculation
 
 - Edges = 41
-- Nodes = 26
+- Nodes = 27
 - Connected components = 1  
-41 - 26 + 2*1 = 17
+41 - 27 + 2*1 = 16
 
-#### CC from hand calculation = 17
+#### CC from hand calculation = 16
 
 #### CC from Lizard = 20
