@@ -139,7 +139,7 @@ def SysFont(name, size, bold=False, italic=False, constructor=None):
     #26
     return constructor(fontname, size, set_bold, set_italic)
 ```
-[]
+[[https://i.imgur.com/5yWYtQD.png]]
 
 ## Calculation
 
