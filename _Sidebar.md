@@ -2,6 +2,8 @@
 
 [Functions' list](https://github.com/arnthor89/pygame/wiki/Functions'-list)
 
+[Cyclomatic Complexity](https://github.com/arnthor89/pygame/wiki/Cyclomatic-Complexity)
+
 Description:
 - []()
 - []()
