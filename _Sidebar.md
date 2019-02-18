@@ -7,7 +7,7 @@
 [Lizard](https://github.com/arnthor89/pygame/wiki/Lizard)
 
 Description and Refactoring Strategy:
-- [_draw_line](https://github.com/arnthor89/pygame/wiki/draw_line)
+- [_draw_line](https://github.com/arnthor89/pygame/wiki/_draw_line)
 - [draw]()
 - [clip_line](https://github.com/arnthor89/pygame/wiki/clip_line)
 - []()
