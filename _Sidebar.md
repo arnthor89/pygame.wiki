@@ -13,9 +13,9 @@ Description and Refactoring Strategy:
 - []()
 - [load_xbm]()
 - [compile]()
+- [add]()
 - []()
-- []()
-- []()
+- [SysFont]()
 - []()
 
 CC Calculation:
