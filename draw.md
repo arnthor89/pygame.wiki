@@ -6,6 +6,3 @@
 
 ## Complexity
 
-
-
-## Refactoring strategy
