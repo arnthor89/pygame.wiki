@@ -1,6 +1,6 @@
 [Home](https://github.com/arnthor89/pygame/wiki)
 
-[]()
+[Functions' list](https://github.com/arnthor89/pygame/wiki/Functions'-list)
 
 Description:
 - []()
