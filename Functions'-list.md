@@ -125,7 +125,7 @@ Here's the list of the 10 functions:
 - Thomas
 ```
       66     16    569      3     120 load_xbm@244-363@src_py/cursors.py
-      66     16    569      3     120 load_xbm@244-363@src_py/cursors.py
+      30     11    191      4      51 compile@189-239@./src_py/cursors.py
 ```
 - Therese
 ```
