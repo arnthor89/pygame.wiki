@@ -16,7 +16,7 @@ Description:
 
 CC Calculation:
 - [CC Calculation: _draw_line](https://github.com/arnthor89/pygame/wiki/CC-calculation:-_draw_line)
-- []()
+- [CC Calculation: add](https://github.com/arnthor89/pygame/wiki/CC-calculation:-add)
 - []()
 - []()
 - []()
