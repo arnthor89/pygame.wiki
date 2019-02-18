@@ -110,7 +110,7 @@ Since we're 5, we should choose a subset of **10 function** (2 for each member) 
 - **Coverage Measurement with our tool** (push your implementation on branch issue7)
 - **Coverage Improvement** writing 2 tests that regards some (preferably all) of the 10 functions
 - **Coverage Improvement Reloaded** write other 2 tests that regards some of the 10 functions (P+ task)
-- Design a **refactoring plan** for the 10 function (maybe this can be written in the same wiki page used for the description)
+- Design a **refactoring plan** for the 5 function (maybe this can be written in the same wiki page used for the description)
 - Actuate a **refactoring** for 2 functions, so that their CC is reduced by 35% (P+ task) (!!! we still have to decide if the 2 function could belong to the usual 10 or should be in the top-10 most complex overall)
 Here's the list of the 10 functions:
 - Alberto
@@ -135,4 +135,5 @@ Here's the list of the 10 functions:
 - Arnthor
 ```
       36     20    214      5      67 SysFont@296-362@src_py/sysfont.py
+      22     10    117      3      33 match_font@379-411@src_py/sysfont.py
 ```
