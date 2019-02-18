@@ -4,6 +4,8 @@
 
 [Cyclomatic Complexity](https://github.com/arnthor89/pygame/wiki/Cyclomatic-Complexity)
 
+[Lizard](https://github.com/arnthor89/pygame/wiki/Lizard)
+
 Description:
 - []()
 - []()
