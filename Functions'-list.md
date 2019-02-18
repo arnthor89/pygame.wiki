@@ -121,6 +121,7 @@ Here's the list of the 10 functions:
 - Martin
 ```
       34     13    253      6      52 clip_line@132-183@src_py/draw_py.py
+      33     14    217      6      73 tmap@238-310@src_py/threads/__init__.py
 ```
 - Thomas
 ```
