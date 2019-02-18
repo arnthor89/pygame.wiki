@@ -7,7 +7,7 @@ The function uses a small set of common font aliases, in the case a specific fon
 
 ## Complexity
 
-The reason for the high complexity in the function is that there are many if statements in the function that increase the cyclomatic complexity of the function.
+The reason for the high complexity of the function is that the system has to account for different system resources, create aliases and handle if a user does not have a specific font in his resources. It also handles both italic and bold style fonts for different styles.
 
 ## Refactoring strategy
 
