@@ -6,10 +6,10 @@
 
 [Lizard](https://github.com/arnthor89/pygame/wiki/Lizard)
 
-Description:
-- []()
-- []()
-- []()
+Description and Refactoring Strategy:
+- [_draw_line]()
+- [draw]()
+- [clip_line]()
 - []()
 - []()
 - []()
