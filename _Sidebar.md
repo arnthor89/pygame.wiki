@@ -10,7 +10,7 @@ Description and Refactoring Strategy:
 - [_draw_line](https://github.com/arnthor89/pygame/wiki/_draw_line)
 - [draw](https://github.com/arnthor89/pygame/wiki/draw)
 - [clip_line](https://github.com/arnthor89/pygame/wiki/clip_line)
-- []()
+- [tmap](https://github.com/arnthor89/pygame/wiki/tmap)
 - [load_xbm](https://github.com/arnthor89/pygame/wiki/load_xbm)
 - [compile](https://github.com/arnthor89/pygame/wiki/compile)
 - [add](https://github.com/arnthor89/pygame/wiki/add)
