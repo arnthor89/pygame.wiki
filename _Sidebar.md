@@ -14,7 +14,7 @@ Description and Refactoring Strategy:
 - [load_xbm](https://github.com/arnthor89/pygame/wiki/load_xbm)
 - [compile](https://github.com/arnthor89/pygame/wiki/compile)
 - [add](https://github.com/arnthor89/pygame/wiki/add)
-- []()
+- [has](https://github.com/arnthor89/pygame/wiki/has)
 - [SysFont](https://github.com/arnthor89/pygame/wiki/SysFont)
 - [match_font](https://github.com/arnthor89/pygame/wiki/match_font)
 
